@@ -27,7 +27,7 @@ This project demonstrates professional security testing techniques. All security
 
 ## Project Overview
 
-Professional security testing demonstration using OWASP ZAP to perform automated vulnerability scanning on DVWA. This project showcases proficiency in security vulnerability identification, penetration testing tools, risk assessment, security documentation, and OWASP Top 10 awareness - essential skills for QA Security Engineers and Security Testers.
+Professional security testing demonstration using OWASP ZAP to perform automated vulnerability scanning on DVWA. This project showcases proficiency in security vulnerability identification, automated security testing tools, risk assessment, security documentation, and OWASP Top 10 awareness - essential skills for QA Security Engineers and Security Testers.
 
 ## Features
 
@@ -45,7 +45,7 @@ Professional security testing demonstration using OWASP ZAP to perform automated
 - **Target Application:** DVWA (Damn Vulnerable Web Application)
 - **Containerization:** Docker
 - **Documentation:** Markdown, HTML Reports
-- **Methodology:** OWASP Testing Guide
+- **Methodology:** OWASP Automated Security Testing
 
 ## Project Structure
 ```
@@ -253,6 +253,7 @@ Security test cases documented in [test_cases/security_tests.md](test_cases/secu
 ## Limitations
 
 - **Automated Testing Only:** No manual penetration testing or business logic testing
+- **Vulnerability Coverage:** Automated scan focused on configuration and header issues; specific SQLi/XSS testing requires manual verification in DVWA vulnerability modules
 - **Limited Scope:** DVWA intentionally vulnerable; real applications require comprehensive testing
 - **Low Security Level:** Testing at DVWA's lowest security setting for maximum vulnerability detection
 - **Spider-Based Discovery:** JavaScript-heavy applications may require ajax spider or manual exploration
@@ -271,14 +272,6 @@ Based on scan results:
 5. **Enable HTTPS/TLS** for encrypted data transmission
 6. **Remove server version banners** to prevent information leakage
 
-## Future Enhancements
-
-- Manual penetration testing for business logic vulnerabilities
-- Authentication and authorization bypass testing
-- API security testing with specialized tools
-- Integration with CI/CD pipeline for continuous security testing
-- Custom ZAP scripts for application-specific vulnerabilities
-- Automated regression testing for previously identified issues
 
 ## Stopping DVWA
 ```bash

@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# ZAP files
+*.zap
+sessions/
+
+# Reports
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
